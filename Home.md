@@ -21,6 +21,7 @@
 | Run a virtual machine | [Hyper-V](Hyper-V) |
 | Install many apps at once, or change Windows features | [Other admin tools](Admin-Tools) |
 | Fix the network, DNS or the hosts file | [Network](Network) |
+| See which apps talk to the internet, and block some of it | [Network](Network#app-firewall) |
 | Repair Windows or make a restore point | [Repair](Repair) |
 | Keep an eye on things from the taskbar | [Tray icon](Tray-Icon) |
 | Build it myself | [Building Tman](Building) |
@@ -36,7 +37,7 @@
 - [ISO builder](ISO-Builder): make a smaller Windows 11 ISO and write it to USB
 - [Hyper-V](Hyper-V): virtual machines, checkpoints, New VM and the built-in console
 - [Other admin tools](Admin-Tools): Get apps, Windows features, control panels, scheduled tasks, Windows Update, accounts, environment variables and shared folders
-- [Network](Network): firewall, network tools, hosts file and the security board
+- [Network](Network): firewall, the App firewall with its rules, blocklists and history, network tools, hosts file and the security board
 - [Repair](Repair): system repair and restore points
 - [Tray icon](Tray-Icon): the live icon, the flyout and separate icons
 
